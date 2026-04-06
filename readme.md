@@ -8,7 +8,7 @@ A Machine Learning web app that predicts whether a telecom customer
 will churn using XGBoost, SMOTE, and SHAP explainability.
 
 ## 🔗 Live Demo
-[👉 Click here to try the app](YOUR_STREAMLIT_LINK)
+[👉 Click here to try the app](https://customer-churn-prediction-eadk6ipbqgprkuj698vmyj.streamlit.app/)
 
 ## 🛠️ Tech Stack
 | Tool | Purpose |
